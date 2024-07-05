@@ -3,7 +3,7 @@
 Purpose
 - A redo-it-better project.
 - GPU computing exposed on a C API (being the C API the door to access from C#, Python, Java, Rust, etc).
-- Game 
+- Game as showcase
   - Cross-platform window framework (with C API).
   - Fragment shader only (made via computer shader in GLSL).
   - Shader-toy style volumetric rendering (clouds, etc).
