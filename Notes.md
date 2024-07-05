@@ -6,6 +6,11 @@ Purpose
 - Game as showcase
   - Cross-platform window framework (C API).
   - Slang (C API).
-  - Fragment shader only (made via computer shader in GLSL and a C API).
-  - Shader-toy style volumetric rendering (clouds, etc).
-  - Arcade shooter, like Bosconian and Defender.
+  - Task<GPU> or Task<CPU> (C API) (problem: how to connect function, input, output)
+  - ECS scenegraphs
+    - Collections of Task<GPU>
+  - Custom pipeline (tessellator, fragment, post-process) via GLSL computer shaders.
+    - Planetary tessellator (mapping sphere to 6-faces cube)
+    - Shadertoy style volumetric rendering (clouds, etc) fragment shader
+    - Screenspace GI post-process
+  - Arcade shooter, like Bosconian and Defender
