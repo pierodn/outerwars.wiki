@@ -1,9 +1,12 @@
-# This is a thoughts-jot-down space
+# This is a thoughts-jot-down space for a early-work-in-progress project
 
 Purpose
-- A C# arcade shooter game, like Bosconian and Defender
+- An API to gain access to GPU computing from any language, starting with C#.
+  - Applications: videogames, mining, AI, quantu computing, simulations, etc.
+  - Showcase demo: A C# arcade shooter game, like Bosconian and Defender
 - developed with LEAN
 - meant to re-exercize gdevice but with GPGPU graphics pipeline and volumetric rendering
+  - How a CUDA-like graphics pipeline compares with the OpenGL graphics pipeline? (tessellation, for example)
 - and produce the sub-modules:
   - Cross-platform window framework (C API).
   - Slang (C API).
