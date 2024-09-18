@@ -2,8 +2,8 @@
 
 # Codenames
 
-- **Gdevice** is the codename of a a long journey coding project that took from 3D graphics programming in OpenGl to procedural generation and GPU computing.
-- **Gdevice2** is the attempt to reboot the gdevice project as a GPGPU layer alternative.
+- **Gdevice** is the codename of a a long journey coding project that took me from 3D graphics programming in OpenGL to procedural generation and GPU computing.
+- **Gdevice2** is the attempt to reboot that project as a lightweight open-source GPGPU layer alternative built in form of library.
 - **Outerwars** is another name for gdevice2 that puts emphasis on the showcase demo that is going to be a videogame.
 
 # This is a thoughts-jot-down space for a early-work-in-progress project
