@@ -9,7 +9,7 @@
 # TODO
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly:
 - [ ] Question whether it's worth the compromise of a C API library compared to an unleashed full C++ library (for C++ only).
-- [ ] Little project: `Param("configuration/window/width") = "720px";`
+- [ ] Little project: `Param width("configuration/window/width") = "720px";`
 
 
 
