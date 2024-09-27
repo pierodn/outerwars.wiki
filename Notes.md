@@ -6,6 +6,15 @@
 - **Gdevice2** is the attempt to reboot that project as a lightweight GPGPU layer alternative built in form of a library.
 - **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is planned to be a game.
 
+# TODO
+- [ ] Explore how CPU and GPU multi-threading can blend smoothly:
+- [ ] Question whether it's worth the compromise of a C API library compared to an unleashed full C++ library (for C++ only).
+- [ ] Little project: `Param("configuration/window/width") = "720px";`
+
+
+
+===
+
 # This is a thoughts-jot-down space for a early-work-in-progress project
 
 Purpose
