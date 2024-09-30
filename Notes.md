@@ -10,7 +10,10 @@
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
 - [ ] Decide whether this code must be C++ or can also be C# or something else.
   - [ ] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages?
-- [ ] Little project: `Param width("configuration/window/width") = "720px";`
+- [ ] Little projects: 
+  - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
+  - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
+
 
 
 
