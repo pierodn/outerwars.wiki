@@ -7,8 +7,9 @@
 - **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is planned to be a game.
 
 # TODO
-- [ ] Explore how CPU and GPU multi-threading can blend smoothly:
-- [ ] Question whether it's worth the compromise of a C API library compared to an unleashed full C++ library (for C++ only).
+- [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
+- [ ] Decide whether this code must be C++ or can also be C# or something else.
+  - [ ] The question is whether it is worth compromising C++ expressivity with a C API to provide a library that can be used by other languages.
 - [ ] Little project: `Param width("configuration/window/width") = "720px";`
 
 
