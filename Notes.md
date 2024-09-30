@@ -9,7 +9,7 @@
 # TODO
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
 - [ ] Decide whether this code must be C++ or can also be C# or something else.
-  - [ ] The question is whether it is worth compromising C++ expressivity with a C API to provide a library that can be used by other languages.
+  - [ ] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages?
 - [ ] Little project: `Param width("configuration/window/width") = "720px";`
 
 
