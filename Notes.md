@@ -2,7 +2,8 @@
 
 # Codenames
 
-- **Gdevice** is the codename of a long-journey coding project that took me from 3D graphics programming in OpenGL SC 1.0.1 to shaders, procedural generation and GPU computing. The name Gdevice doesn't really stand for something specific. You can think of it as "game device" or "generation device" or "GPU device", but I never cared about spending a minute to define what it can stand for.
+- **Gdevice** is the codename of a long-journey coding project that took me from 3D graphics programming in OpenGL SC 1.0.1 to shaders, procedural generation and GPU computing.
+The name Gdevice doesn't really stand for anything specific. You can think of it as "game device" or "generation device" or "GPU device", but I never cared about spending a minute to define what it can stand for.
 - **Gdevice2** is the attempt to reboot that project as a lightweight GPGPU layer alternative, built in form of a library.
 - **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is planned to be a videogame.
 
