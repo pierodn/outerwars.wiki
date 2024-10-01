@@ -6,6 +6,9 @@
 The name Gdevice doesn't really stand for anything specific. You can think of it as "game device" or "generation device" or "GPU device", but I never cared about spending a minute to define what it can stand for.
 - **Gdevice2** is the attempt to reboot that project as a lightweight GPGPU layer alternative, built in form of a library.
 - **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is planned to be a videogame.
+  - The proposed game would be a modern representation of arcade games like Bosconian and Defender.
+  - Realized with fragment shader only and in form of OpenGL compute shader (that forced to reconceive the Graphics pipeline).
+  - 
 
 # TODO
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
