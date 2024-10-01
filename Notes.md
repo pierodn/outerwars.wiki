@@ -7,8 +7,8 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 - **Gdevice2** is the attempt to reboot that project as a lightweight GPGPU layer alternative, built in form of a library.
 - **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is planned to be a videogame.
   - The proposed game would be a modern representation of arcade games like Bosconian and Defender.
-  - Realized with fragment shader only and in form of OpenGL compute shader (that forced to reconceive the Graphics pipeline).
-  - 
+  - Realized with fragment shader only and in form of OpenGL compute shader, that would imply to reconceive the Graphics pipeline.
+  - Catch the opportunity to make a space fps exciting (like Doom Ethernal).
 
 # TODO
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
