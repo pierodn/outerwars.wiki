@@ -11,11 +11,15 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - Catch the opportunity to make a space fps games exciting like Doom Ethernal : )
 
 # TODO
-- [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
-- [ ] Decide whether this code must be C++ or can also be C# or something else.
+- [X] Decide whether this code must be C++ or can also be C# or something else.
   - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages?
   - [X] Use CppSharp to generate the glue code for C# ?
   - [X] Not worth it. Just use C++.
+- [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
+  - [ ] Use C++11 std tread (#include <thread>) and make GPU version that takes GLSL code.
+    - [ ] Window class (Gdevice C++)
+    - [ ] Return some pixel buffer?
+    - [ ] use a CPU thread to write to it
 - [ ] Little projects: 
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
