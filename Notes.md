@@ -20,7 +20,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
     - [ ] Window class (Gdevice C++)
     - [ ] Return some pixel buffer?
     - [ ] use a CPU thread to write to it
-  - [ ] Should we implement std thread in C++03 and still go with VS2008 ?
+  - [ ] Should implement std thread in C++03 and still go with VS2008 ?
 - [ ] Little projects: 
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
