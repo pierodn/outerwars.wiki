@@ -17,6 +17,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [X] Not worth it => Just use C++
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
   - [ ] Use C++11 or develop a C+03 version (VS2008) of std::thread.
+    - [ ] No lamda. But manages functor parameters.
   - [ ] Make a GPU version that takes GLSL code.
   - [ ] Window class (Gdevice C++).
   - [ ] Return some pixel buffer?
