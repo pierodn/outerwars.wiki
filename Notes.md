@@ -12,9 +12,9 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 
 # TODO
 - [X] Decide whether this code must be C++ or can also be C# or something else.
-  - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages?
-  - [X] Use CppSharp to generate the glue code for C# ?
-  - [X] Not worth it. Just use C++.
+  - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages? => NO
+  - [X] Use CppSharp to generate the glue code for C# ? => Maybe
+  - [X] Not worth it => Just use C++
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
   - [ ] Use C++11 std tread (#include <thread>) and make GPU version that takes GLSL code.
     - [ ] Window class (Gdevice C++)
