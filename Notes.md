@@ -16,11 +16,11 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [X] Use CppSharp to generate the glue code for C# ? => Maybe
   - [X] Not worth it => Just use C++
 - [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
-  - [ ] Use C++11 std thread (#include <thread>) and make GPU version that takes GLSL code.
-    - [ ] Window class (Gdevice C++)
-    - [ ] Return some pixel buffer?
-    - [ ] use a CPU thread to write to it
-  - [ ] Should implement std thread in C++03 and still go with VS2008 ?
+  - [ ] Use C++11 or develop a C+03 version (VS2008) of std::thread.
+  - [ ] Make a GPU version that takes GLSL code.
+  - [ ] Window class (Gdevice C++).
+  - [ ] Return some pixel buffer?
+  - [ ] Use a CPU thread to write to it.
 - [ ] Little projects: 
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
