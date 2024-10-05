@@ -19,7 +19,8 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] `gd::thread`, a C++03 implementation of std::thread that work with both CPU and GPU threads.
     - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
     - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
-  - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
+  - [ ] `gd::log`
+  - [ ] Persistent parameters: `gd::param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
 
 
