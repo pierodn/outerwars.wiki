@@ -25,8 +25,10 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] `gd::log`
   - [ ] `gd::param`, parameters persistence directable to file or registry.
     - [ ] `gd::param width("configuration/window/width") = "720px";`
+    - [ ] gd::param should also manage bitmap persistance ?
   - ECS scenegraphs (C API)
-    - As Collections of Task<GPU> [TBD]
+    - [ ] As Collections of Task<GPU> ? [TBD]
+    - [ ] Terrain: clipmap and heightmap nodes
 - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
   - [ ] Building
   - [ ] Testing
