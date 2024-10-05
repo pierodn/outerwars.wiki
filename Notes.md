@@ -14,14 +14,20 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 - [X] Decide whether this code must be C++ or can also be C# or something else.
   - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages? => NO
   - [X] Use CppSharp to generate the glue code for C# ? => Maybe
-- [ ] Small projects: 
-  - [ ] `gd::window`, windowloop, pixel framebuffer in form of some gd::buffer [TBD]
+- [ ] Sub-modules: 
+  - [ ] `gd::window`, sort of pixeltoaster, with pixel framebuffer in form of some gd::array [TBD]
+  - [ ] `gd::array`
   - [ ] `gd::thread`, a C++03 implementation of std::thread that work with both CPU and GPU threads.
     - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
     - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
   - [ ] `gd::log`
-  - [ ] Persistent parameters: `gd::param width("configuration/window/width") = "720px";`
-  - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
+  - [ ] `gd::param`, parameters persistence directable to file or registry.
+    - [ ] `gd::param width("configuration/window/width") = "720px";`
+  - [ ] `gd::GLSL` (SLANG).
+- [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
+  - [ ] Building
+  - [ ] Testing
+  - [ ] Code analysis
 
 
 
