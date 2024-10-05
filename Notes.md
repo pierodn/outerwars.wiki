@@ -23,7 +23,8 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] Return some pixel buffer?
   - [ ] Use a CPU thread to write to it.
 - [ ] Little projects: 
-  - [ ] `gd::thread t1(functionThread, params); t1.join();`
+  - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
+  - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
 
