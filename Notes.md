@@ -5,7 +5,9 @@
 - **Gdevice** is the codename of a long-journey coding project that took me from 3D graphics programming in OpenGL SC 1.0.1 to shaders, procedural generation and GPU computing.
 The name Gdevice doesn't really stand for anything specific. You can think of it as "game device" or "generation device" or "GPU device", but I never cared about spending a minute to define what it can stand for.
 - **Gdevice2** is the attempt to reboot that project as a lightweight GPGPU layer alternative for videogames, mining, AI, quantu computing, simulations, etc., in C++.
-- **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is a videogame, a modern representation of arcade games like Bosconian and Defender, realized with fragment shader using OpenGL compute shader, and that would imply to reconceive the graphics pipeline: generator => tessellator => clipper => raster = fragment => post-process.
+- **Outerwars** is another name for gdevice2 with emphasis on the showcase demo that is a videogame:
+  - modern representation of arcade games like Bosconian and Defender
+  - graphics pipeline realized by OpenGL compute shader: generator => tessellator => clipper => raster = fragment => post-process
 
 # TODO
 - [X] Decide whether this code must be C++ or can also be C# or something else.
