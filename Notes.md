@@ -16,11 +16,12 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] `gd::array`, some array that can be input/output for cpu/gpu functions [TBD] 
   - [ ] `gd::window` : gd::array
     - [ ] game-loop like in pixeltoaster (writing in a gd::array).
-  - [ ] `gd::thread`, a C++03 implementation of std::thread that works with both CPU and GPU functions.
-    - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
-    - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
-      - [ ] compute shader pre-processor
-  - [ ] `gd::GLSL` (SLANG).
+  - [ ] Blend CPU and GPU code smoothly
+    - [ ] `gd::GLSL`, write CPU code that looks like GPU code.
+    - [ ] `gd::thread`, a C++03 implementation of std::thread that works with both CPU and GPU functions.
+      - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
+      - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
+        - [ ] compute shader pre-processor
   - [ ] `gd::log`
   - [ ] `gd::param`, parameters persistence directable to file or registry.
     - [ ] `gd::param width("configuration/window/width") = "720px";`
