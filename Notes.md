@@ -10,7 +10,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - Graphics pipeline realized by OpenGL compute shaders:
     - generator => tessellator => clipper => raster = fragment => post-process
 
-# TODO
+# Plan
 - [X] Resolved dilemma C++ or C# (C API limitations, etc) => `C++`
 - [ ] Sub-modules:
   - [ ] `gd::array` can be VBO or PBO and input/output for CPU/GPU functions [TBD] 
