@@ -14,17 +14,11 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 - [X] Decide whether this code must be C++ or can also be C# or something else.
   - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages? => NO
   - [X] Use CppSharp to generate the glue code for C# ? => Maybe
-  - [X] Not worth it => Just use C++
-- [ ] Explore how CPU and GPU multi-threading can blend smoothly in code.
-  - [ ] Use C++11 or implement a C+03 version (VS2008) of std::thread.
-    - [ ] No lamda. But manages functor parameters.
-  - [ ] Make a GPU version that takes GLSL code.
-  - [ ] Window class (Gdevice C++).
-  - [ ] Return some pixel buffer?
-  - [ ] Use a CPU thread to write to it.
-- [ ] Little projects: 
-  - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
-  - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
+- [ ] Small projects: 
+  - [ ] gd::window, windowloop, pixel framebuffer
+  - [ ] gd::thread, a C++03 implementation of std::thread that work with both CPU and GPU threads.
+    - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
+    - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
   - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
 
