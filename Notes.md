@@ -18,7 +18,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
     - [ ] game-loop like in pixeltoaster (writing in a gd::array).
   - [ ] Blend CPU and GPU code smoothly
     - [ ] `gd::GLSL`, write CPU code that looks like GPU code [needs preprocessing].
-    - [ ] `gd::thread`, a C++03 implementation of std::thread that works with both CPU and GPU functions.
+    - [ ] `gd::thread`, C++03 implementation of std::thread that works with both CPU and GPU functions.
       - [ ] `gd::thread t1(cpuFunction, params); ... t1.join();`
       - [ ] `gd::thread t2(gpuFunction, params); ... t2.join();`
         - [ ] Compute shader pre-processor
