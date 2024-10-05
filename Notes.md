@@ -11,9 +11,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 generator => tessellator => clipper => raster = fragment => post-process
 
 # TODO
-- [X] Decide whether this code must be C++ or can also be C# or something else.
-  - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages? => NO
-  - [X] Use CppSharp to generate the glue code for C# ? => Maybe
+- [X] Resolved dilemma C++ or C# (C API limitations, etc) => `C++`
 - [ ] Sub-modules: 
   - [ ] `gd::window` : gd::array (some array that can be input/output for cpu/gpu functions [TBD])
   - [ ] `gd::thread`, a C++03 implementation of std::thread that works with both CPU and GPU functions.
