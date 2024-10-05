@@ -15,8 +15,8 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [X] Is it worth compromising C++ expressivity to provide a C API library that can be used by other languages? => NO
   - [X] Use CppSharp to generate the glue code for C# ? => Maybe
 - [ ] Small projects: 
-  - [ ] gd::window, windowloop, pixel framebuffer
-  - [ ] gd::thread, a C++03 implementation of std::thread that work with both CPU and GPU threads.
+  - [ ] `gd::window`, windowloop, pixel framebuffer in form of some gd::buffer [TBD]
+  - [ ] `gd::thread`, a C++03 implementation of std::thread that work with both CPU and GPU threads.
     - [ ] `gd::thread t1(cpuFunction, params); t1.join();`
     - [ ] `gd::thread t2(gpuFunction, params); t2.join();`
   - [ ] Persistent variables: `Param width("configuration/window/width") = "720px";`
