@@ -16,7 +16,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] `gd::array` can be VBO or PBO and input/output for CPU/GPU functions [TBD] 
   - [ ] `gd::window` : gd::array
     - [ ] game-loop like in pixeltoaster (writing in a gd::array).
-  - [ ] Blend CPU and GPU code smoothly
+  - [ ] Blending CPU and GPU code smoothly:
     - [ ] `gd::GLSL`, write CPU code that looks like GPU code [needs preprocessing].
     - [ ] `gd::thread`, C++03 implementation of std::thread that works with both CPU and GPU functions.
       - [ ] `gd::thread t1(cpuFunction, params); ... t1.join();`
@@ -26,6 +26,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
   - [ ] `gd::param`, parameters persistence directable to file or registry.
     - [ ] `gd::param width("configuration/window/width") = "720px";`
     - [ ] gd::param should also manage bitmap persistance ?
+      - [ ] gd::param<Bitmap> ?
   - ECS scenegraphs (C API)
     - [ ] As Collections of Task<GPU> ? [TBD]
     - [ ] Terrain: clipmap and heightmap nodes
