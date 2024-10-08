@@ -14,7 +14,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 - [X] Resolved dilemma C++ or C# (C API limitations, etc) => `C++`
 - [ ] Steps:
   - [ ] `gd::array` can be VBO or PBO and input/output for CPU/GPU functions [TBD] 
-  - [ ] `gd::window` : gd::array
+  - [ ] `gd::window` extends gd::array
     - [ ] game-loop writing in the gd::array like in **pixeltoaster**. [example](https://stackoverflow.com/questions/10036527/render-buffer-on-screen-in-windows)
     - [ ] game-loop writing in the gd::array like in **fragmentshader** (OpenGL computer shader).
   - [ ] Blending CPU and GPU code smoothly:
@@ -28,6 +28,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
     - [ ] `gd::param width("configuration/window/width") = "720px";`
     - [ ] gd::param should also manage *bitmap* persistance ?
   - ECS scenegraph
+    - [ ] Decide what should run in sequence or in parallel.
     - [ ] As Collections of Task<GPU> ? [TBD]
     - [ ] Terrain: clipmap and heightmap nodes
 - [ ] [Github CI/CD](https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/)
