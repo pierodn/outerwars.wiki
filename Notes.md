@@ -15,7 +15,7 @@ The name Gdevice doesn't really stand for anything specific. You can think of it
 - [ ] Steps:
   - [ ] `gd::array` can be VBO or PBO and input/output for CPU/GPU functions [TBD] 
   - [ ] `gd::window` extends gd::array
-    - [ ] game-loop writing in the gd::array like in **pixeltoaster**. [example](https://stackoverflow.com/questions/10036527/render-buffer-on-screen-in-windows)
+    - [ ] game-loop writing in the gd::array like in **pixeltoaster**: [example](https://stackoverflow.com/questions/10036527/render-buffer-on-screen-in-windows)
     - [ ] game-loop writing in the gd::array like in **fragmentshader** (OpenGL computer shader).
   - [ ] Blending CPU and GPU code smoothly:
     - [ ] `gd::GLSL`, write CPU code that looks like GPU code [needs preprocessing].
